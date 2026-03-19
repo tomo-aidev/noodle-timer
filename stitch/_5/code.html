@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+
+<html lang="ja"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f20d0d",
+                        "background-light": "#f8f5f5",
+                        "background-dark": "#221010",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<title>Cup Noodle Timer</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen">
+<div class="max-w-md mx-auto min-h-screen flex flex-col bg-white dark:bg-zinc-900 shadow-xl relative overflow-hidden">
+<!-- Header -->
+<header class="flex items-center px-6 py-5 justify-between">
+<button class="text-slate-900 dark:text-slate-100 flex items-center justify-center">
+<span class="material-symbols-outlined text-2xl">arrow_back_ios</span>
+</button>
+<h1 class="text-xl font-bold tracking-tight text-center flex-1">カップヌードルタイマー</h1>
+<button class="text-slate-900 dark:text-slate-100 flex items-center justify-center">
+<span class="material-symbols-outlined text-2xl">settings</span>
+</button>
+</header>
+<!-- Main Content Scrollable Area -->
+<main class="flex-1 flex flex-col items-center px-6 overflow-y-auto pb-24">
+<!-- Hero Image -->
+<div class="w-full mt-2 mb-6 rounded-xl overflow-hidden aspect-video relative shadow-md">
+<img alt="Steaming cup of noodles" class="w-full h-full object-cover" data-alt="A delicious steaming cup of instant ramen noodles" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCP6x_VoF7rrr1sVtImYcBHO11zftRo0L3QXz79p6_hmWIQl9SXuuTyZGwcnv9RM3VLLtZoIFCmJ0RMo20G_SRLR8BY8O6T86Bi4AcN_yZ_EtaWq_YuENgyEaNdXv7dnQz4QYq8kXkxH4hKeufOQ2689IkSeoBNiQzM3wDs4YrhyVJr7lpId83_KfgcsmG6vZISd_82Oyar0AMb4qNno3-lD0T_gDGp-SiWVMuvdptJj-82pJn6Tc7mqeLykZiE-wSPcoAQ1OjOvR2a"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
+</div>
+<!-- Circular Timer Display -->
+<div class="relative flex items-center justify-center w-64 h-64 my-4">
+<!-- Progress Background -->
+<svg class="w-full h-full transform -rotate-90">
+<circle class="text-primary/10" cx="128" cy="128" fill="transparent" r="110" stroke="currentColor" stroke-width="12"></circle>
+<circle class="text-primary" cx="128" cy="128" fill="transparent" r="110" stroke="currentColor" stroke-dasharray="691" stroke-dashoffset="172" stroke-linecap="round" stroke-width="12"></circle>
+</svg>
+<!-- Time Display -->
+<div class="absolute flex flex-col items-center">
+<span class="text-6xl font-black text-slate-900 dark:text-white tracking-tighter">03:00</span>
+<span class="text-sm font-bold text-primary mt-1 tracking-widest uppercase">Remaining</span>
+</div>
+</div>
+<!-- Pause Button -->
+<div class="mt-4 mb-8">
+<button class="w-16 h-16 flex items-center justify-center rounded-full bg-primary/10 text-primary hover:bg-primary/20 transition-colors">
+<span class="material-symbols-outlined text-3xl font-bold">pause</span>
+</button>
+</div>
+<!-- Control Area -->
+<div class="w-full space-y-4">
+<!-- Main Custom Timer -->
+<button class="w-full py-4 bg-primary text-white rounded-xl font-bold text-lg shadow-lg shadow-primary/30 active:scale-95 transition-transform">
+                    俺タイマー
+                </button>
+<!-- Quick Presets -->
+<div class="grid grid-cols-3 gap-4">
+<button class="flex flex-col items-center justify-center py-5 bg-background-light dark:bg-zinc-800 border border-slate-200 dark:border-zinc-700 rounded-xl active:bg-primary/5 transition-colors group">
+<span class="text-2xl font-bold text-slate-900 dark:text-white group-active:text-primary">3分</span>
+</button>
+<button class="flex flex-col items-center justify-center py-5 bg-background-light dark:bg-zinc-800 border border-slate-200 dark:border-zinc-700 rounded-xl active:bg-primary/5 transition-colors group">
+<span class="text-2xl font-bold text-slate-900 dark:text-white group-active:text-primary">4分</span>
+</button>
+<button class="flex flex-col items-center justify-center py-5 bg-background-light dark:bg-zinc-800 border border-slate-200 dark:border-zinc-700 rounded-xl active:bg-primary/5 transition-colors group">
+<span class="text-2xl font-bold text-slate-900 dark:text-white group-active:text-primary">5分</span>
+</button>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="absolute bottom-0 left-0 right-0 bg-white/80 dark:bg-zinc-900/80 backdrop-blur-md border-t border-slate-100 dark:border-zinc-800 flex justify-around items-center px-4 pb-6 pt-3">
+<a class="flex flex-col items-center text-primary" href="#">
+<span class="material-symbols-outlined fill-1">timer</span>
+<span class="text-[10px] font-bold mt-1">タイマー</span>
+</a>
+<a class="flex flex-col items-center text-slate-400" href="#">
+<span class="material-symbols-outlined">history</span>
+<span class="text-[10px] font-bold mt-1">履歴</span>
+</a>
+<a class="flex flex-col items-center text-slate-400" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="text-[10px] font-bold mt-1">設定</span>
+</a>
+</nav>
+</div>
+</body></html>

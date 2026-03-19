@@ -1,41 +1,55 @@
-# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+# Flutter/Dart
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
 
-# dependencies
-node_modules/
+# Symbolication
+app.*.symbols
+app.*.map.json
 
-# Expo
-.expo/
-dist/
-web-build/
-expo-env.d.ts
+# Android Studio
+/android/app/debug
+/android/app/profile
+/android/app/release
+.gradle/
 
-# Native
-.kotlin/
-*.orig.*
+# IntelliJ
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# macOS
+.DS_Store
+*.swp
+
+# Secrets & credentials
+*.env
+*.env.*
+*.keystore
 *.jks
 *.p8
 *.p12
 *.key
 *.mobileprovision
-
-# Metro
-.metro-health-check*
-
-# debug
-npm-debug.*
-yarn-debug.*
-yarn-error.*
-
-# macOS
-.DS_Store
 *.pem
+key.properties
+google-services.json
+GoogleService-Info.plist
 
-# local env files
-.env*.local
+# Generated
+.flutter-plugins
+.flutter-plugins-dependencies
+.metadata
+*.lock
 
-# typescript
-*.tsbuildinfo
-
-# generated native folders
-/ios
-/android
+# Build artifacts
+/ios/Pods/
+/ios/.symlinks/
+/ios/Flutter/Flutter.framework
+/ios/Flutter/Flutter.podspec
+/macos/Pods/
+/macos/Flutter/GeneratedPluginRegistrant.swift

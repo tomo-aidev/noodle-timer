@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f20d0d",
+                        "background-light": "#f8f5f5",
+                        "background-dark": "#221010",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<title>Cup Noodle Log</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen">
+<!-- Header -->
+<header class="sticky top-0 z-50 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-primary/10 px-4 py-4 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-3xl">ramen_dining</span>
+<h1 class="text-xl font-extrabold tracking-tight text-slate-900 dark:text-slate-100">ズルログ</h1>
+</div>
+<button class="bg-primary/10 p-2 rounded-full text-primary hover:bg-primary/20 transition-colors">
+<span class="material-symbols-outlined">settings</span>
+</button>
+</header>
+<main class="max-w-md mx-auto pb-24">
+<!-- Stats Summary -->
+<div class="p-4 grid grid-cols-2 gap-4">
+<div class="bg-white dark:bg-slate-800 p-5 rounded-xl shadow-sm border border-primary/5 flex flex-col gap-1">
+<span class="text-slate-500 dark:text-slate-400 text-sm font-medium">今週のズルズル</span>
+<div class="flex items-baseline gap-1">
+<span class="text-3xl font-extrabold text-primary">12</span>
+<span class="text-slate-400 text-xs font-bold uppercase">杯</span>
+</div>
+<div class="flex items-center gap-1 text-emerald-600 text-xs font-bold mt-2 bg-emerald-50 dark:bg-emerald-900/20 w-fit px-2 py-0.5 rounded-full">
+<span class="material-symbols-outlined text-sm">今週のズルズル</span>
+<span>+30%</span>
+</div>
+</div>
+<div class="bg-white dark:bg-slate-800 p-5 rounded-xl shadow-sm border border-primary/5 flex flex-col gap-1">
+<span class="text-slate-500 dark:text-slate-400 text-sm font-medium">背徳感レベル</span>
+<div class="flex items-baseline gap-1">
+<span class="text-3xl font-extrabold text-primary uppercase">ヤバめ</span>
+</div>
+<div class="flex items-center gap-1 text-primary text-xs font-bold mt-2 bg-primary/10 w-fit px-2 py-0.5 rounded-full">
+<span class="material-symbols-outlined text-sm">背徳感レベル</span>
+<span>深夜の誘惑</span>
+</div>
+</div>
+</div>
+<!-- Weekly Slurps Chart -->
+<section class="px-4 py-2">
+<div class="bg-white dark:bg-slate-800 rounded-xl p-6 shadow-sm border border-primary/5">
+<div class="flex justify-between items-end mb-6">
+<div>
+<h2 class="text-lg font-bold">週刊ズルズル統計</h2>
+<p class="text-slate-400 text-sm">Mon, Oct 23 - Sun, Oct 29</p>
+</div>
+<span class="text-primary font-bold text-2xl">+2 <small class="text-xs text-slate-400">先週比</small></span>
+</div>
+<div class="flex items-end justify-between h-40 gap-2 px-2">
+<div class="flex-1 flex flex-col items-center gap-2">
+<div class="w-full bg-primary/10 rounded-t-lg relative group cursor-pointer" style="height: 60%;">
+<div class="absolute inset-0 bg-primary rounded-t-lg opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</div>
+<span class="text-xs font-bold text-slate-400 uppercase">M</span>
+</div>
+<div class="flex-1 flex flex-col items-center gap-2">
+<div class="w-full bg-primary/10 rounded-t-lg relative group cursor-pointer" style="height: 25%;">
+<div class="absolute inset-0 bg-primary rounded-t-lg opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</div>
+<span class="text-xs font-bold text-slate-400 uppercase">T</span>
+</div>
+<div class="flex-1 flex flex-col items-center gap-2">
+<div class="w-full bg-primary/10 rounded-t-lg relative group cursor-pointer" style="height: 15%;">
+<div class="absolute inset-0 bg-primary rounded-t-lg opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</div>
+<span class="text-xs font-bold text-slate-400 uppercase">W</span>
+</div>
+<div class="flex-1 flex flex-col items-center gap-2">
+<div class="w-full bg-primary/10 rounded-t-lg relative group cursor-pointer" style="height: 40%;">
+<div class="absolute inset-0 bg-primary rounded-t-lg opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</div>
+<span class="text-xs font-bold text-slate-400 uppercase">T</span>
+</div>
+<div class="flex-1 flex flex-col items-center gap-2">
+<div class="w-full bg-primary/10 rounded-t-lg relative group cursor-pointer" style="height: 95%;">
+<div class="absolute inset-0 bg-primary rounded-t-lg opacity-100 transition-opacity shadow-[0_0_15px_rgba(242,13,13,0.3)]"></div>
+</div>
+<span class="text-xs font-bold text-primary uppercase">F</span>
+</div>
+<div class="flex-1 flex flex-col items-center gap-2">
+<div class="w-full bg-primary/10 rounded-t-lg relative group cursor-pointer" style="height: 30%;">
+<div class="absolute inset-0 bg-primary rounded-t-lg opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</div>
+<span class="text-xs font-bold text-slate-400 uppercase">S</span>
+</div>
+<div class="flex-1 flex flex-col items-center gap-2">
+<div class="w-full bg-primary/10 rounded-t-lg relative group cursor-pointer" style="height: 75%;">
+<div class="absolute inset-0 bg-primary rounded-t-lg opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</div>
+<span class="text-xs font-bold text-slate-400 uppercase">S</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Heatmap Section -->
+<section class="p-4">
+<div class="bg-gradient-to-br from-slate-900 to-background-dark text-white rounded-xl p-6 relative overflow-hidden">
+<div class="relative z-10">
+<div class="flex items-center gap-2 mb-4">
+<span class="material-symbols-outlined text-primary fill-1">local_fire_department</span>
+<h2 class="text-lg font-bold">背徳の深夜ヒートマップ</h2>
+</div>
+<div class="grid grid-cols-7 gap-1">
+<!-- Heatmap dots simplified -->
+<div class="aspect-square bg-primary/20 rounded-sm"></div>
+<div class="aspect-square bg-primary/40 rounded-sm"></div>
+<div class="aspect-square bg-primary/10 rounded-sm"></div>
+<div class="aspect-square bg-primary/80 rounded-sm"></div>
+<div class="aspect-square bg-primary/20 rounded-sm"></div>
+<div class="aspect-square bg-primary/10 rounded-sm"></div>
+<div class="aspect-square bg-primary/40 rounded-sm"></div>
+<!-- More dots for visual density -->
+<div class="aspect-square bg-primary/60 rounded-sm"></div>
+<div class="aspect-square bg-primary/100 rounded-sm ring-2 ring-white/20"></div>
+<div class="aspect-square bg-primary/20 rounded-sm"></div>
+<div class="aspect-square bg-primary/40 rounded-sm"></div>
+<div class="aspect-square bg-primary/10 rounded-sm"></div>
+<div class="aspect-square bg-primary/80 rounded-sm"></div>
+<div class="aspect-square bg-primary/20 rounded-sm"></div>
+<div class="aspect-square bg-primary/10 rounded-sm"></div>
+<div class="aspect-square bg-primary/40 rounded-sm"></div>
+<div class="aspect-square bg-primary/60 rounded-sm"></div>
+<div class="aspect-square bg-primary/100 rounded-sm"></div>
+<div class="aspect-square bg-primary/20 rounded-sm"></div>
+<div class="aspect-square bg-primary/40 rounded-sm"></div>
+<div class="aspect-square bg-primary/10 rounded-sm"></div>
+</div>
+<p class="mt-4 text-xs text-slate-400">あなたの背徳タイムは午前2時。旨辛シーフードが相棒のようです。</p>
+</div>
+<!-- Abstract decorative background -->
+<div class="absolute -right-10 -bottom-10 opacity-20 transform rotate-12">
+<span class="material-symbols-outlined text-[120px]">soup_kitchen</span>
+</div>
+</div>
+</section>
+<!-- Ranking -->
+<section class="p-4">
+<h2 class="text-lg font-bold mb-4 px-1">推し麺ランキング</h2>
+<div class="space-y-3">
+<!-- Rank 1 -->
+<div class="bg-white dark:bg-slate-800 p-4 rounded-xl flex items-center justify-between border-l-4 border-primary">
+<div class="flex items-center gap-4">
+<div class="size-12 bg-primary text-white rounded-full flex items-center justify-center font-black text-xl italic">01</div>
+<div>
+<h3 class="font-bold">旨辛シーフード</h3>
+<p class="text-xs text-slate-400">累計5杯</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-primary">emoji_events</span>
+</div>
+<!-- Rank 2 -->
+<div class="bg-white dark:bg-slate-800 p-4 rounded-xl flex items-center justify-between border-l-4 border-slate-300">
+<div class="flex items-center gap-4">
+<div class="size-12 bg-slate-200 dark:bg-slate-700 rounded-full flex items-center justify-center font-black text-xl italic">02</div>
+<div>
+<h3 class="font-bold">正統派醤油</h3>
+<p class="text-xs text-slate-400">累計4杯</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-slate-400">military_tech</span>
+</div>
+<!-- Rank 3 -->
+<div class="bg-white dark:bg-slate-800 p-4 rounded-xl flex items-center justify-between border-l-4 border-amber-600">
+<div class="flex items-center gap-4">
+<div class="size-12 bg-amber-100 dark:bg-amber-900/30 rounded-full flex items-center justify-center font-black text-xl italic text-amber-600">03</div>
+<div>
+<h3 class="font-bold">濃厚カレー</h3>
+<p class="text-xs text-slate-400">累計3杯</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-amber-600">workspace_premium</span>
+</div>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation -->
+<nav class="fixed bottom-0 left-0 right-0 bg-white/90 dark:bg-background-dark/90 backdrop-blur-lg border-t border-slate-200 dark:border-slate-800 px-6 py-3 flex justify-between items-center max-w-md mx-auto rounded-t-2xl shadow-2xl">
+<a class="flex flex-col items-center gap-1 group" href="#">
+<span class="material-symbols-outlined text-slate-400 group-hover:text-primary transition-colors">history</span>
+<span class="text-[10px] font-bold uppercase tracking-widest text-slate-400 group-hover:text-primary">履歴</span>
+</a>
+<a class="flex flex-col items-center gap-1 group" href="#">
+<span class="material-symbols-outlined text-primary fill-1">analytics</span>
+<span class="text-[10px] font-bold uppercase tracking-widest text-primary">分析</span>
+</a>
+<div class="relative -top-8">
+<button class="bg-primary size-14 rounded-full shadow-lg shadow-primary/40 flex items-center justify-center text-white ring-4 ring-background-light dark:ring-background-dark">
+<span class="material-symbols-outlined text-3xl">add</span>
+</button>
+</div>
+<a class="flex flex-col items-center gap-1 group" href="#">
+<span class="material-symbols-outlined text-slate-400 group-hover:text-primary transition-colors">trophy</span>
+<span class="text-[10px] font-bold uppercase tracking-widest text-slate-400 group-hover:text-primary">ランク</span>
+</a>
+<a class="flex flex-col items-center gap-1 group" href="#">
+<span class="material-symbols-outlined text-slate-400 group-hover:text-primary transition-colors">account_circle</span>
+<span class="text-[10px] font-bold uppercase tracking-widest text-slate-400 group-hover:text-primary">マイページ</span>
+</a>
+</nav>
+</body></html>

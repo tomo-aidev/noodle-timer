@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f20d0d",
+                        "background-light": "#f8f5f5",
+                        "background-dark": "#221010",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<title>Cup Noodle Settings</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen flex flex-col">
+<header class="sticky top-0 z-10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-primary/10">
+<div class="flex items-center p-4 justify-between max-w-md mx-auto w-full">
+<button class="text-slate-900 dark:text-slate-100 flex size-10 items-center justify-center hover:bg-primary/10 rounded-full transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h2 class="text-lg font-bold leading-tight tracking-tight flex-1 text-center pr-10">設定</h2>
+</div>
+</header>
+<main class="flex-1 max-w-md mx-auto w-full pb-24">
+<!-- Profile Section -->
+<div class="p-6 flex flex-col items-center">
+<div class="relative">
+<div class="size-24 rounded-full bg-primary/10 flex items-center justify-center overflow-hidden border-2 border-primary">
+<img class="w-full h-full object-cover" data-alt="User profile avatar eating noodles" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzBpA31msb7ZHNfPCDvf3Gvv3RBQvbvAbi3soMy7rwYGiap9HjmNgUFM36wzAy2Q2F_iobN3R3H9eOuRviIP7i4Bo27XwvDw4HthwxVrkX2kshROwcghTdm9F22qcEJ4od0eybn1l6Slf0LwkLeCP17npDtSKTzTDu_j15DWhK_GsE6YgpKKcz-4MijCIGzPybkMt-uQw8nuIbvRjwQQrWg2RfgVYss13Kz6WPJyAHkB8NmWsiYl22VXOGxRwmrQRG_wY7rgCy8E_C"/>
+</div>
+<div class="absolute bottom-0 right-0 bg-primary text-white p-1.5 rounded-full border-2 border-background-light dark:border-background-dark">
+<span class="material-symbols-outlined text-sm block">edit</span>
+</div>
+</div>
+<h3 class="mt-4 text-xl font-bold">Noodle Lover</h3>
+<p class="text-slate-500 dark:text-slate-400 text-sm">premium_member@slurp.com</p>
+</div>
+<!-- Notifications Section -->
+<div class="px-4 py-2">
+<h3 class="text-primary text-xs font-bold uppercase tracking-widest px-2 pb-2">通知設定</h3>
+<div class="bg-white dark:bg-slate-900/50 rounded-xl overflow-hidden border border-primary/5 shadow-sm">
+<div class="flex items-center gap-4 px-4 py-4 justify-between border-b border-primary/5">
+<div class="flex items-center gap-3">
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/10 shrink-0 size-10">
+<span class="material-symbols-outlined">notifications</span>
+</div>
+<div>
+<p class="text-base font-semibold leading-none">注文状況</p>
+<p class="text-xs text-slate-500 mt-1">お届け状況をお知らせします</p>
+</div>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-slate-200 peer-focus:outline-none rounded-full peer dark:bg-slate-700 peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all dark:border-gray-600 peer-checked:bg-primary"></div>
+</label>
+</div>
+<div class="flex items-center gap-4 px-4 py-4 justify-between">
+<div class="flex items-center gap-3">
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/10 shrink-0 size-10">
+<span class="material-symbols-outlined">local_fire_department</span>
+</div>
+<div>
+<p class="text-base font-semibold leading-none">お得な情報</p>
+<p class="text-xs text-slate-500 mt-1">限定クーポンやキャンペーン情報</p>
+</div>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-slate-200 peer-focus:outline-none rounded-full peer dark:bg-slate-700 peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all dark:border-gray-600 peer-checked:bg-primary"></div>
+</label>
+</div>
+</div>
+</div>
+<!-- General Section -->
+<!-- My Timer Section -->
+<div class="px-4 py-2">
+<h3 class="text-primary text-xs font-bold uppercase tracking-widest px-2 pb-2">俺タイマー設定 (自分専用)</h3>
+<div class="bg-white dark:bg-slate-900/50 rounded-xl overflow-hidden border border-primary/5 shadow-sm">
+<div class="flex items-center gap-4 px-4 py-4 justify-between">
+<div class="flex items-center gap-3">
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/10 shrink-0 size-10">
+<span class="material-symbols-outlined">timer</span>
+</div>
+<div>
+<p class="text-base font-semibold leading-none">設定時間</p>
+<p class="text-xs text-slate-500 mt-1">お好みの硬さに合わせて調整</p>
+</div>
+</div>
+<div class="flex items-center gap-3 bg-slate-100 dark:bg-slate-800 rounded-lg p-1">
+<button class="size-8 flex items-center justify-center text-primary hover:bg-white dark:hover:bg-slate-700 rounded-md transition-colors">
+<span class="material-symbols-outlined text-xl">remove</span>
+</button>
+<span class="text-base font-bold min-w-[70px] text-center">3分 00秒</span>
+<button class="size-8 flex items-center justify-center text-primary hover:bg-white dark:hover:bg-slate-700 rounded-md transition-colors">
+<span class="material-symbols-outlined text-xl">add</span>
+</button>
+</div>
+</div>
+</div>
+</div><div class="px-4 py-6">
+<h3 class="text-primary text-xs font-bold uppercase tracking-widest px-2 pb-2">その他</h3>
+<div class="bg-white dark:bg-slate-900/50 rounded-xl overflow-hidden border border-primary/5 shadow-sm">
+<a class="flex items-center gap-4 px-4 py-4 justify-between hover:bg-primary/5 transition-colors border-b border-primary/5" href="#">
+<div class="flex items-center gap-3">
+<div class="text-slate-600 dark:text-slate-300 flex items-center justify-center rounded-lg bg-slate-100 dark:bg-slate-800 shrink-0 size-10">
+<span class="material-symbols-outlined">info</span>
+</div>
+<p class="text-base font-medium">アプリについて</p>
+</div>
+<span class="material-symbols-outlined text-slate-400">chevron_right</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-4 justify-between hover:bg-primary/5 transition-colors border-b border-primary/5" href="#">
+<div class="flex items-center gap-3">
+<div class="text-slate-600 dark:text-slate-300 flex items-center justify-center rounded-lg bg-slate-100 dark:bg-slate-800 shrink-0 size-10">
+<span class="material-symbols-outlined">description</span>
+</div>
+<p class="text-base font-medium">利用規約</p>
+</div>
+<span class="material-symbols-outlined text-slate-400">chevron_right</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-4 justify-between hover:bg-primary/5 transition-colors" href="#">
+<div class="flex items-center gap-3">
+<div class="text-slate-600 dark:text-slate-300 flex items-center justify-center rounded-lg bg-slate-100 dark:bg-slate-800 shrink-0 size-10">
+<span class="material-symbols-outlined">shield_lock</span>
+</div>
+<p class="text-base font-medium">プライバシーポリシー</p>
+</div>
+<span class="material-symbols-outlined text-slate-400">chevron_right</span>
+</a>
+</div>
+</div>
+<!-- Logout -->
+<div class="px-4 py-2">
+<button class="w-full flex items-center justify-center gap-2 py-4 rounded-xl border-2 border-primary/20 text-primary font-bold hover:bg-primary/5 transition-colors"><span class="material-symbols-outlined">logout</span>ログアウト</button>
+<p class="text-center text-xs text-slate-400 mt-6">Version 2.4.1 (612)</p>
+</div>
+</main>
+<!-- Bottom Navigation -->
+<nav class="fixed bottom-0 left-0 right-0 bg-white dark:bg-slate-900 border-t border-primary/10 px-4 pb-safe pt-2 z-20">
+<div class="max-w-md mx-auto flex gap-2">
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-slate-400" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">home</span>
+</div>
+<p class="text-[10px] font-medium leading-normal tracking-wide">ホーム</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-slate-400" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">receipt_long</span>
+</div>
+<p class="text-[10px] font-medium leading-normal tracking-wide">注文</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-slate-400" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">featured_seasonal_and_gifts</span>
+</div>
+<p class="text-[10px] font-medium leading-normal tracking-wide">特典</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-primary" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">settings</span>
+</div>
+<p class="text-[10px] font-bold leading-normal tracking-wide">設定</p>
+</a>
+</div>
+</nav>
+</body></html>
